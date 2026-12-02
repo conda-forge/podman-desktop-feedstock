@@ -46,7 +46,7 @@ requirements:
     # Linux-specific build requirements
     - if: linux
       then:
-        - pkg-config                  # Package configuration
+        - pkgconf                  # Package configuration
     # Windows-specific build requirements
     - if: win
       then:
